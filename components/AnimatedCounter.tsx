@@ -18,12 +18,15 @@ export default function AnimatedCounter({
   prefix = "",
   duration = 1.4
 }: AnimatedCounterProps) {
-  const [displayValue, setDisplayValue] = useState(0);
+  // Initialize with real value so SSR, crawlers, and initial paint show accurate figures
+  const [displayValue, setDisplayValue] = useState(value);
+  const [hasAnimated, setHasAnimated] = useState(false);
   const ref = useRef<HTMLSpanElement>(null);
   const inView = useInView(ref, { once: true, amount: 0.2 });
 
   useEffect(() => {
-    if (!inView) return;
+    if (!inView || hasAnimated) return;
+    setHasAnimated(true);
 
     let start = 0;
     const end = value;
@@ -46,7 +49,7 @@ export default function AnimatedCounter({
     }, 1000 / 60);
 
     return () => clearInterval(timer);
-  }, [inView, value, duration]);
+  }, [inView, value, duration, hasAnimated]);
 
   return (
     <span ref={ref} className="animated-counter-num">

@@ -111,7 +111,7 @@ export default function CertificationsGallery() {
                 <ShieldCheck size={14} /> OFFICIAL ACADEMIC RECOGNITION
               </span>
               <span className="featured-sub-tag">
-                <Sparkles size={12} /> Top <AnimatedCounter value={20} suffix="%" /> in Industrial Design
+                <Sparkles size={12} /> Top 20% in Industrial Design
               </span>
             </div>
 
