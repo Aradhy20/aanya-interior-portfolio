@@ -26,32 +26,38 @@ export const metadata: Metadata = {
   description:
     "Explore Aanya Jain's interior and industrial design portfolio featuring sustainable spatial design, furniture concepts, ergonomic solutions, 3D visualization and creative design projects.",
   keywords: [
-    // Primary Keywords
+    // Primary & Talent Keywords
     "Aanya Jain Interior Design Portfolio",
     "Interior Design Portfolio",
     "Interior and Industrial Design",
     "Spatial Design Portfolio",
     "Furniture Design Portfolio",
-    // Secondary Keywords
+    "Interior Design Student Portfolio India",
+    "Interior Design Fresher Portfolio",
+    "Interior Design Portfolio for Freshers",
+    "Interior Design Internship Portfolio",
+    "Industrial Design Student Portfolio India",
+    "BDes Interior Design Portfolio",
+    // Technical & Disciplinary Clusters
     "Sustainable Interior Design",
     "Ergonomic Furniture Design",
+    "Spatial Planning Interior Design",
     "Residential Space Planning",
     "Hospitality Interior Design",
     "3D Interior Visualization",
-    "Furniture Layout Design",
+    "Space Saving Furniture Design Portfolio",
+    "Barrier Free Accessible Toilet Case Study",
+    "Modular Construction Shelter Design",
+    "Passive Cooling Residential Interior",
+    "AutoCAD Interior Drafting Portfolio",
+    // Recruiter & Talent Acquisition
+    "Hire Interior Design Student Intern",
     "Interior Design Student in India",
-    "Interior Design Projects",
-    "Architectural Space Planning",
-    // Location Keywords
-    "Interior Design Portfolio Agra",
-    "Interior Designer Agra",
-    "Interior Design Student Agra",
-    "Spatial Design India",
-    "Interior Design Portfolio India",
-    // Institution Keywords
     "Banasthali Vidyapith Design Student",
-    "AutoCAD Interior Designer",
-    "3ds Max Spatial Renders"
+    "Interior Design Projects India",
+    "Architectural Space Planning India",
+    "Interior Design Portfolio Agra",
+    "Interior Designer Agra"
   ],
   authors: [{ name: SITE_CONFIG.name, url: baseUrl }],
   creator: SITE_CONFIG.name,
