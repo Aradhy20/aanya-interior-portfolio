@@ -5,6 +5,7 @@ import Image from "next/image";
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
 import { ArrowDown, Download, ArrowUpRight, MapPin, Award, Sparkles } from "lucide-react";
 import { SITE_CONFIG } from "@/data/site-config";
+import { trackContactClick, trackResumeDownload } from "@/lib/analytics";
 
 export default function HeroInteractive() {
   const frameRef = useRef<HTMLDivElement>(null);
@@ -76,6 +77,7 @@ export default function HeroInteractive() {
             className="button button-light hero-btn-magnetic"
             href={SITE_CONFIG.resumeDownloadUrl}
             download="Aanya-Jain-Resume.pdf"
+            onClick={() => trackResumeDownload("hero")}
           >
             <Download size={14} />
             <span>Download Resume</span>
@@ -85,6 +87,7 @@ export default function HeroInteractive() {
             href={SITE_CONFIG.portfolioBookUrl}
             target="_blank"
             rel="noreferrer"
+            onClick={() => trackContactClick("portfolio_book", "hero")}
           >
             <span>View Full Portfolio</span>
             <ArrowUpRight size={15} />

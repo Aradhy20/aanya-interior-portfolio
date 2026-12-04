@@ -20,6 +20,7 @@ import {
 import { PROJECTS, getProjectBySlug, type Project } from "@/data/projects";
 import { SITE_CONFIG } from "@/data/site-config";
 import ProjectImageViewer from "@/components/ProjectImageViewer";
+import TrackedLink from "@/components/TrackedLink";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -486,19 +487,24 @@ export default async function ProjectCaseStudyPage({ params }: Props) {
               and collaborative design inquiries.
             </p>
             <div className="cta-buttons-row">
-              <a
+              <TrackedLink
                 href={`mailto:${SITE_CONFIG.email}?subject=Inquiry regarding ${project.title}`}
                 className="button button-light"
+                eventType="contact_click"
+                channel="email"
+                source={`project_${project.slug}`}
               >
                 <Mail size={15} /> Discuss This Project <ArrowUpRight size={14} />
-              </a>
-              <a
+              </TrackedLink>
+              <TrackedLink
                 href={SITE_CONFIG.resumeDownloadUrl}
                 download="Aanya-Jain-Resume.pdf"
                 className="button button-dark"
+                eventType="resume_download"
+                source={`project_${project.slug}`}
               >
                 <Download size={15} /> Download Full Resume (PDF)
-              </a>
+              </TrackedLink>
             </div>
           </div>
         </section>

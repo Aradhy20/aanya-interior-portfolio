@@ -47,6 +47,7 @@ import CustomCursor from "@/components/CustomCursor";
 import HeroInteractive from "@/components/HeroInteractive";
 import AnimatedCounter from "@/components/AnimatedCounter";
 import { FAQS } from "@/data/faq";
+import { trackContactClick, trackResumeDownload } from "@/lib/analytics";
 
 const BOOK_URL = SITE_CONFIG.portfolioBookUrl;
 const RESUME_URL = SITE_CONFIG.resumeDownloadUrl;
@@ -186,6 +187,7 @@ export default function Home() {
               download="Aanya-Jain-Resume.pdf"
               className="nav-resume-link"
               title="Download verified resume (PDF)"
+              onClick={() => trackResumeDownload("header_nav")}
             >
               <Download size={13} /> Resume
             </a>
@@ -292,6 +294,7 @@ export default function Home() {
                 href={RESUME_URL}
                 download="Aanya-Jain-Resume.pdf"
                 className="button button-dark"
+                onClick={() => trackResumeDownload("about_cv")}
               >
                 <Download size={14} /> Download Verified Resume (PDF)
               </a>
@@ -557,14 +560,16 @@ export default function Home() {
                 for <em>possibility.</em>
               </h2>
               <p className="contact-intro-text">
-                I am open to interior and industrial design internships,
-                academic design research, and collaborative spatial projects.
+                Available for 2027 Interior, Spatial &amp; Industrial Design
+                internships and junior design collaborations across India and
+                international studios (remote, hybrid, or on-site).
               </p>
 
               <div className="contact-action-row">
                 <a
                   className="button button-light"
                   href={`mailto:${SITE_CONFIG.email}`}
+                  onClick={() => trackContactClick("email", "contact_cta")}
                 >
                   <Mail size={15} /> Send an Email <ArrowUpRight size={14} />
                 </a>
@@ -572,6 +577,7 @@ export default function Home() {
                   className="button button-dark"
                   href={RESUME_URL}
                   download="Aanya-Jain-Resume.pdf"
+                  onClick={() => trackResumeDownload("contact_cta")}
                 >
                   <Download size={15} /> Download Resume (PDF)
                 </a>
@@ -581,6 +587,7 @@ export default function Home() {
                 <a
                   href={`mailto:${SITE_CONFIG.email}`}
                   className="channel-item"
+                  onClick={() => trackContactClick("email", "contact_channels")}
                 >
                   <Mail size={16} />
                   <span>{SITE_CONFIG.email}</span>
@@ -588,6 +595,7 @@ export default function Home() {
                 <a
                   href={`tel:${SITE_CONFIG.phone.replace(/\s+/g, "")}`}
                   className="channel-item"
+                  onClick={() => trackContactClick("phone", "contact_channels")}
                 >
                   <Phone size={16} />
                   <span>{SITE_CONFIG.phoneDisplay}</span>

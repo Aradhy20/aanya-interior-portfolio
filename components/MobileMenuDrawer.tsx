@@ -14,6 +14,7 @@ import {
   MapPin
 } from "lucide-react";
 import { SITE_CONFIG } from "@/data/site-config";
+import { trackContactClick, trackResumeDownload } from "@/lib/analytics";
 
 type Props = {
   isOpen: boolean;
@@ -106,7 +107,10 @@ export default function MobileMenuDrawer({ isOpen, onClose }: Props) {
                   href={SITE_CONFIG.resumeDownloadUrl}
                   download="Aanya-Jain-Resume.pdf"
                   className="button button-dark mobile-btn"
-                  onClick={onClose}
+                  onClick={() => {
+                    trackResumeDownload("mobile_drawer");
+                    onClose();
+                  }}
                 >
                   <Download size={15} />
                   <span>Download Resume (PDF)</span>
@@ -133,6 +137,7 @@ export default function MobileMenuDrawer({ isOpen, onClose }: Props) {
                   href={`mailto:${SITE_CONFIG.email}`}
                   aria-label="Email Aanya Jain"
                   className="drawer-social-link"
+                  onClick={() => trackContactClick("email", "mobile_drawer")}
                 >
                   <Mail size={15} />
                   <span>Email</span>
@@ -141,6 +146,7 @@ export default function MobileMenuDrawer({ isOpen, onClose }: Props) {
                   href={`tel:${SITE_CONFIG.phone.replace(/\s+/g, "")}`}
                   aria-label="Call Aanya Jain"
                   className="drawer-social-link"
+                  onClick={() => trackContactClick("phone", "mobile_drawer")}
                 >
                   <Phone size={15} />
                   <span>Call</span>
