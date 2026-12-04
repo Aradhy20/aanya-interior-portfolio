@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import Image from "next/image";
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
 import { ArrowDown, Download, ArrowUpRight, MapPin, Award, Sparkles } from "lucide-react";
 import { SITE_CONFIG } from "@/data/site-config";
@@ -48,12 +49,7 @@ export default function HeroInteractive() {
   return (
     <section className="shell hero" id="top">
       {/* Left Copy Column */}
-      <motion.div
-        className="hero-copy"
-        initial={{ opacity: 0, y: 22 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
-      >
+      <div className="hero-copy">
         <div className="eyebrow">
           <span className="eyebrow-dot" /> {SITE_CONFIG.studentStatus.toUpperCase()}{" "}
           <span className="eyebrow-line" />
@@ -100,26 +96,18 @@ export default function HeroInteractive() {
           {SITE_CONFIG.university} ({SITE_CONFIG.degree}, {SITE_CONFIG.graduationYears})
         </div>
 
-        <motion.div
-          className="hero-cert-highlight"
-          initial={{ opacity: 0, y: 12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.55, delay: 0.3 }}
-        >
+        <div className="hero-cert-highlight">
           <Award size={13} className="hero-cert-icon" />
           <span>Top 20% · Industrial Design · Banasthali Vidyapith · 2026</span>
           <span className="hero-cert-sparkle">
             <Sparkles size={11} />
           </span>
-        </motion.div>
-      </motion.div>
+        </div>
+      </div>
 
       {/* Right Visual Column with 3D Tilt & Parallax */}
-      <motion.div
+      <div
         className="hero-visual"
-        initial={{ opacity: 0, scale: 0.96 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.12 }}
         ref={frameRef}
         onMouseMove={handleMouseMove}
         onMouseEnter={handleMouseEnter}
@@ -136,18 +124,20 @@ export default function HeroInteractive() {
           transition={{ type: "spring", damping: 15 }}
         >
           {/* Main Portrait with Hover Zoom & Clip Reveal */}
-          <div className="portrait-image-wrapper">
-            <motion.img
+          <motion.div
+            className="portrait-image-wrapper"
+            animate={{ scale: isHovered ? 1.05 : 1 }}
+            transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+          >
+            <Image
               src="/images/aanya-portrait.webp"
               alt="Aanya Jain — Interior and Industrial Design Student in sage-green tailored blazer"
               className="portrait-img-main"
-              animate={{
-                scale: isHovered ? 1.05 : 1
-              }}
-              transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-              loading="eager"
+              priority
+              fetchPriority="high"
               width={540}
               height={680}
+              sizes="(max-width: 768px) 90vw, 460px"
             />
             {/* Cinematic subtle light gradient sheen on hover */}
             <motion.div
@@ -155,7 +145,7 @@ export default function HeroInteractive() {
               animate={{ opacity: isHovered ? 0.15 : 0 }}
               transition={{ duration: 0.4 }}
             />
-          </div>
+          </motion.div>
 
           {/* Floating AJ Design Stamp */}
           <motion.div
@@ -196,7 +186,7 @@ export default function HeroInteractive() {
           aria-hidden="true"
           style={{ rotate: orbitRotate }}
         />
-      </motion.div>
+      </div>
     </section>
   );
 }

@@ -66,9 +66,9 @@ export const PROJECTS: Project[] = [
     seoImage: "/images/aanya-jain-worker-module-bagru-spatial-design.webp",
     imageAlt:
       "Worker’s Module architectural site analysis drawing illustrating climatic conditions, solar orientation, summer winds, setbacks, and module zoning on a 7-acre site in Bagru",
-    metaTitle: "Worker’s Module — Sustainable Modular Housing Design | Aanya Jain",
+    metaTitle: "Worker’s Module — Sustainable Housing | Aanya Jain",
     metaDescription:
-      "Explore Aanya Jain's Worker’s Module case study: a sustainable modular shelter concept for block-printing artisans in Bagru, Rajasthan using local materials and cross-ventilation.",
+      "Sustainable modular shelter case study in Bagru, Rajasthan featuring climatic site analysis, passive cooling, AutoCAD plans, and worker welfare zoning.",
     keywords: [
       "Worker's Module",
       "Modular Construction Shelter Design",
@@ -210,9 +210,9 @@ export const PROJECTS: Project[] = [
     seoImage: "/images/aanya-jain-centre-table-furniture-design.webp",
     imageAlt:
       "Modern centre table with slatted wooden top, tubular metal cantilever base, and pull-out nesting stools in an outdoor garden setting",
-    metaTitle: "Space-Saving Centre Table & Nesting Stools | Aanya Jain Furniture Design",
+    metaTitle: "Space-Saving Centre Table & Nesting Stools | Aanya Jain",
     metaDescription:
-      "Discover Aanya Jain's space-saving centre table design featuring 4 concealed nesting ottomans for compact Indian urban living and smart spatial optimization.",
+      "Space-saving centre table with 4 concealed nesting stools combining bent tubular steel, slatted timber, anthropometric sizing, and CAD joinery drawings.",
     keywords: [
       "Centre Table",
       "Space Saving Furniture Design Portfolio",
@@ -351,9 +351,9 @@ export const PROJECTS: Project[] = [
     seoImage: "/images/aanya-jain-tide-terra-rooftop-cafe-pune.webp",
     imageAlt:
       "Tide & Terra rooftop hospitality design 3D visualization featuring sunken ocean-blue lounge seating, travertine columns, timber decks, and panoramic sunset city horizon in Kothrud, Pune",
-    metaTitle: "Tide & Terra — Rooftop Cafe Interior Design Pune | Aanya Jain",
+    metaTitle: "Tide & Terra — Rooftop Cafe Interior Pune | Aanya Jain",
     metaDescription:
-      "Case study of Tide & Terra: an earthy, coastal-inspired rooftop cafe and lounge in Kothrud, Pune featuring zoned indoor-outdoor seating and ambient lighting.",
+      "Hospitality spatial design case study in Kothrud, Pune balancing sunken lounge zoning, natural travertine & teak materials, lighting plans, and 3D renders.",
     keywords: [
       "Tide & Terra",
       "Rooftop Cafe Interior Design",
@@ -494,9 +494,9 @@ export const PROJECTS: Project[] = [
     seoImage: "/images/aanya-jain-universal-accessible-toilet-design.webp",
     imageAlt:
       "Universal Toilet / Special Ability WC architectural technical sheet featuring furniture layout with wheelchair turning radii, longitudinal and cross sections, flooring layout, and MoHUA barrier-free guidelines at Architecture Department, Banasthali Vidyapith",
-    metaTitle: "Universal Institutional Toilet — Barrier-Free Accessible Design | Aanya Jain",
+    metaTitle: "Universal Toilet — Barrier-Free Design | Aanya Jain",
     metaDescription:
-      "Case study on universal, barrier-free institutional toilet design at Banasthali Vidyapith complying with MoHUA accessibility guidelines and CPWD standards.",
+      "Institutional barrier-free restroom redesign at Banasthali Vidyapith meeting MoHUA standards with 1500mm wheelchair turning radii and AutoCAD plans.",
     keywords: [
       "Universal Toilet",
       "Barrier Free Accessible Toilet Case Study",
@@ -644,9 +644,9 @@ export const PROJECTS: Project[] = [
     seoImage: "/images/aanya-jain-shulabh-residential-interior-ahmedabad.webp",
     imageAlt:
       "Shulabh residential balcony design 3D visualization featuring terracotta jaali screen, wooden armchair with sage cushion, round coffee table, and illuminated shelves in Ahmedabad, Gujarat",
-    metaTitle: "Shulabh — Vernacular Passive Residential Interior Ahmedabad | Aanya Jain",
+    metaTitle: "Shulabh — Passive Residential Interior | Aanya Jain",
     metaDescription:
-      "Comprehensive case study of Shulabh: a climate-responsive residential interior in Ahmedabad, Gujarat utilizing passive cooling courtyards and terracotta jali screens.",
+      "Climate-responsive residential interior in Ahmedabad using terracotta jaali passive cooling, Kota stone, ergonomic space planning, and 3D visualization.",
     keywords: [
       "Shulabh",
       "Passive Cooling Residential Interior",
@@ -788,9 +788,9 @@ export const PROJECTS: Project[] = [
     seoImage: "/images/aanya-jain-dining-chair-furniture-design.webp",
     imageAlt:
       "Custom solid hardwood dining chairs and table suite arranged in an elegant sunlit dining hall with arched floor-to-ceiling windows overlooking a landscaped garden",
-    metaTitle: "Solid Wood Dining Chair — Ergonomic Prototype & Joinery | Aanya Jain",
+    metaTitle: "Ergonomic Solid Wood Dining Chair | Aanya Jain",
     metaDescription:
-      "Explore Aanya Jain's solid wood dining chair case study featuring 1:1 physical prototyping, lumbar posture angles, and traditional mortise-and-tenon joinery.",
+      "Solid wood dining chair prototype exploring lumbar ergonomics, 1:1 physical scale testing, mortise-and-tenon joinery drawings, and 3D suite renders.",
     keywords: [
       "Dining Chair Design Prototype",
       "Ergonomic Furniture Design Examples",

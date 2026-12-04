@@ -3,7 +3,6 @@ import Script from "next/script";
 import { Playfair_Display, DM_Sans } from "next/font/google";
 import "./globals.css";
 import { SITE_CONFIG } from "@/data/site-config";
-import { FAQS } from "@/data/faq";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -25,7 +24,7 @@ const baseUrl = SITE_CONFIG.siteUrl.replace(/\/$/, "");
 export const metadata: Metadata = {
   title: "Aanya Jain | Interior & Industrial Design Portfolio",
   description:
-    "Explore Aanya Jain's interior and industrial design portfolio featuring sustainable spatial design, furniture concepts, ergonomic solutions, 3D visualization and creative design projects.",
+    "Aanya Jain's interior & industrial design student portfolio showcasing spatial planning, ergonomic furniture, CAD drawings, 3D renders, and internship work.",
   keywords: [
     // Primary & Talent Keywords
     "Aanya Jain Interior Design Portfolio",
@@ -80,7 +79,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Aanya Jain | Interior & Industrial Design Portfolio",
     description:
-      "Explore Aanya Jain's interior and industrial design portfolio featuring sustainable spatial design, furniture concepts, ergonomic solutions, 3D visualization and creative design projects.",
+      "Aanya Jain's interior & industrial design student portfolio showcasing spatial planning, ergonomic furniture, CAD drawings, 3D renders, and internship work.",
     url: baseUrl,
     siteName: "Aanya Jain Design Portfolio",
     locale: "en_US",
@@ -98,7 +97,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Aanya Jain | Interior & Industrial Design Portfolio",
     description:
-      "Explore Aanya Jain's interior and industrial design portfolio featuring sustainable spatial design, furniture concepts, ergonomic solutions, 3D visualization and creative design projects.",
+      "Aanya Jain's interior & industrial design student portfolio showcasing spatial planning, ergonomic furniture, CAD drawings, 3D renders, and internship work.",
     images: ["/images/aanya-jain-interior-designer-agra-portrait.webp"]
   },
   robots: {
@@ -173,29 +172,6 @@ const jsonLd = {
         "@id": `${baseUrl}/#person`
       },
       inLanguage: "en-US"
-    },
-    {
-      "@type": "ProfilePage",
-      "@id": `${baseUrl}/#profilepage`,
-      url: `${baseUrl}/`,
-      name: "Aanya Jain — Interior & Industrial Design Portfolio",
-      mainEntity: {
-        "@id": `${baseUrl}/#person`
-      },
-      dateCreated: "2026-01-15T00:00:00Z",
-      dateModified: "2026-03-09T00:00:00Z"
-    },
-    {
-      "@type": "FAQPage",
-      "@id": `${baseUrl}/#faqpage`,
-      mainEntity: FAQS.map((faq) => ({
-        "@type": "Question",
-        name: faq.question,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: faq.answer
-        }
-      }))
     }
   ]
 };

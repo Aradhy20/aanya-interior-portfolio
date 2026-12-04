@@ -139,6 +139,9 @@ export default function CertificatesCarousel({
                 src={activeCert.previewImage || activeCert.image}
                 alt={activeCert.title}
                 className="cert-active-scan-img"
+                width={640}
+                height={460}
+                loading="lazy"
                 draggable={false}
               />
               <div className="cert-active-overlay">

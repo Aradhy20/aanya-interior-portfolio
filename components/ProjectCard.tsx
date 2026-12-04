@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowUpRight, MapPin, Calendar, Eye } from "lucide-react";
 import type { Project } from "@/data/projects";
@@ -35,13 +36,14 @@ export default function ProjectCard({ project, onSelect }: Props) {
         }}
         aria-label={`Quick view case study modal: ${project.title}`}
       >
-        <img
+        <Image
           src={project.image}
           alt={project.imageAlt}
           loading="lazy"
           className="project-art-img"
           width={600}
           height={380}
+          sizes="(max-width: 768px) 92vw, (max-width: 1160px) 46vw, 540px"
         />
         <span className="art-number">{project.number}</span>
         <div className="art-category-pill">{project.category}</div>

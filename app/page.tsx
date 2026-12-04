@@ -46,9 +46,40 @@ import FaqSection from "@/components/FaqSection";
 import CustomCursor from "@/components/CustomCursor";
 import HeroInteractive from "@/components/HeroInteractive";
 import AnimatedCounter from "@/components/AnimatedCounter";
+import { FAQS } from "@/data/faq";
 
 const BOOK_URL = SITE_CONFIG.portfolioBookUrl;
 const RESUME_URL = SITE_CONFIG.resumeDownloadUrl;
+const BASE_URL = SITE_CONFIG.siteUrl.replace(/\/$/, "");
+
+const homeJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": `${BASE_URL}/#profilepage`,
+      url: `${BASE_URL}/`,
+      name: "Aanya Jain — Interior & Industrial Design Portfolio",
+      mainEntity: {
+        "@id": `${BASE_URL}/#person`
+      },
+      dateCreated: "2026-01-15T00:00:00Z",
+      dateModified: "2026-12-04T00:00:00Z"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${BASE_URL}/#faqpage`,
+      mainEntity: FAQS.map((faq) => ({
+        "@type": "Question",
+        name: faq.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: faq.answer
+        }
+      }))
+    }
+  ]
+};
 
 export default function Home() {
   const [filter, setFilter] = useState<ProjectFilter>("All");
@@ -94,6 +125,10 @@ export default function Home() {
 
   return (
     <main id="top">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homeJsonLd) }}
+      />
       {/* Desktop Custom Follower Cursor */}
       <CustomCursor />
 
@@ -103,7 +138,6 @@ export default function Home() {
           <a
             className="brand"
             href="#top"
-            aria-label={`${SITE_CONFIG.name} home`}
           >
             <span className="brand-mark">A.</span>
             <span className="brand-copy">
@@ -382,7 +416,7 @@ export default function Home() {
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <div className="software-info">
-                  <h4>{tool.name}</h4>
+                  <h3>{tool.name}</h3>
                   <small>{tool.category}</small>
                 </div>
               </div>
